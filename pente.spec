@@ -2,7 +2,7 @@
 
 Name:    pente
 Version: 2.2.5
-Release: 9
+Release: 10
 Summary: Five in a row game for X
 Source:  http://www.igoweb.org/~wms/comp/pente/%{name}-%{version}.tar.gz
 Source2: %{name}-icons.tar.bz2
@@ -30,7 +30,7 @@ for playing over a network.
 
 %prep
 %setup -q
-%patch -p1
+%patch 0 -p1
 
 %build
 %configure2_5x --host=%{_host} --target=%{_target_platform} --with-x
